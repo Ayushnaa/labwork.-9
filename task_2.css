@@ -1,0 +1,76 @@
+/* General Page Styling */
+body {
+    background-color: #00BFFF; /* Deep Sky Blue */
+    color: #330000;            /* Dark Brown/Maroon Text */
+    font-family: "Verdana", sans-serif;
+    margin: 20px;
+}
+
+/* Container to center the layout if needed */
+#container {
+    width: 80%;
+    margin: 0 auto;
+    border: 2px solid #330000;
+}
+
+/* Header and Footer */
+header, footer {
+    background-color: #cca666; /* Tan/Gold */
+    text-align: center;
+    padding: 10px;
+    border-bottom: 2px solid #330000;
+}
+
+footer {
+    border-bottom: none;
+    border-top: 2px solid #330000;
+    font-size: 0.8em;
+}
+
+/* Flexbox Wrapper for the columns */
+.wrapper {
+    display: flex;
+}
+
+/* Left Navigation Column */
+nav {
+    background-color: #E8D882; /* Lighter Yellow */
+    width: 25%;
+    padding: 20px;
+    border-right: 2px solid #330000;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+nav a {
+    color: #330000;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Right Main Content Column */
+main {
+    background-color: #f1e8b8; /* Pale Cream */
+    width: 75%;
+    padding: 20px;
+    position: relative;
+}
+
+/* Positioning the Pirate Image to the right */
+.pirate-img {
+    float: right;
+    margin: 10px;
+    border: 1px solid #330000;
+}
+
+/* Clearfix for the floated image */
+main::after {
+    content: "";
+    display: table;
+    clear: both;
+}
